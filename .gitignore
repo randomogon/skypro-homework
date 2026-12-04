@@ -1,2 +1,7 @@
 .vscode/
 lesson_08/.env
+__pycache__/
+.pytest_cache/
+lesson_10/allure-results/
+lesson_10/allure-report/
+lesson_09/.env
